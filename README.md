@@ -2,9 +2,7 @@
 
 An **AIML Student** at **Dwarkadas J. Sanghvi College of Engineering, India**.
 
-![Nikshaan](https://raw.githubusercontent.com/Nikshaan/Nikshaan/main/profile-summary-card-output/apprentice/0-profile-details.svg)
-
-| ![Stats](https://raw.githubusercontent.com/Nikshaan/Nikshaan/main/profile-summary-card-output/apprentice/3-stats.svg) | ![Commits](https://raw.githubusercontent.com/Nikshaan/Nikshaan/main/profile-summary-card-output/apprentice/4-productive-time.svg) |
+| ![Stats](https://raw.githubusercontent.com/Nikshaan/Nikshaan/main/profile-summary-card-output/noctis_minimus/3-stats.svg) | ![Commits](https://raw.githubusercontent.com/Nikshaan/Nikshaan/main/profile-summary-card-output/noctis_minimus/4-productive-time.svg) |
 | :--- | :--- |
 
 <table>
